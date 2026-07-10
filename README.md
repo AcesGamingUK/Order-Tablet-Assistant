@@ -1,7 +1,5 @@
 # Order Tablet Assistant
 
-![icon](icon.png)
-
 Automatically creates orders for your shop.
 
 Instead of manually checking, **Order Tablet Assistant** analyses your store, checks available stock, and builds an order containing only the products you actually need.
